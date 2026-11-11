@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prabhat Singh | Full Stack Engineer · MERN &amp; GenAI</title>
+<meta name="description"
+content="Full Stack Software Engineer specializing in MERN-stack platforms, GraphQL APIs, and GenAI-powered applications — RAG chatbots, LLM document pipelines, and production-grade cloud deployments. Based in Mumbai, India.">
+<meta name="keywords"
+content="Prabhat Singh, Prabhat Singh Software Engineer, Prabhat Singh Full Stack Developer, Prabhat Singh MERN, Prabhat Singh GenAI, Prabhat Singh Mumbai, Prabhat Singh GitHub, Prabhat Singh LinkedIn, Full Stack Developer, MERN Stack Developer, React Developer, Node.js Developer, RAG Chatbot Developer, LLM Engineer, OpenAI, Azure OpenAI, Qdrant, GraphQL Developer, FastAPI, Next.js">
+<meta name="author" content="Prabhat Singh">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f6f5fb">
+<meta http-equiv="Cache-Control" content="max-age=86400, public">
+<script>
+/* Theme boot — runs before first paint so there is no flash.
+ * Light is the default; dark only when the visitor chose it. */
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('theme'); } catch (e) {}
+  if (t !== 'light' && t !== 'dark') t = 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prabhat Singh | Full Stack Engineer · MERN & GenAI">
+<meta property="og:description" content="Full Stack Software Engineer building MERN-stack platforms and GenAI-powered applications — RAG chatbots, LLM pipelines, and production-grade APIs.">
+<meta property="og:url" content="https://pra1233.github.io">
+<meta property="og:site_name" content="Prabhat Singh">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://pra1233.github.io/req/img/profile.jpg">
+<meta property="og:image:alt" content="Prabhat Singh — Full Stack &amp; GenAI Engineer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prabhat Singh | Full Stack Engineer · MERN & GenAI">
+<meta name="twitter:description" content="Full Stack Software Engineer building MERN-stack platforms and GenAI-powered applications — RAG chatbots, LLM pipelines, and production-grade APIs.">
+<meta name="twitter:image" content="https://pra1233.github.io/req/img/profile.jpg">
+<meta name="twitter:image:alt" content="Prabhat Singh — Full Stack &amp; GenAI Engineer">
+<link rel="canonical" href="https://pra1233.github.io">
+
+<!-- Verified profiles (rel=me identity + crawlable entity links) -->
+<link rel="me" href="https://www.linkedin.com/in/iamprabhat-singh/">
+<link rel="me" href="https://github.com/Pra1233">
+
+<link rel="icon" href="req/img/fav/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="req/img/fav/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="req/img/fav/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="req/img/fav/favicon-16x16.png">
+<link rel="apple-touch-icon" href="req/img/fav/apple-touch-icon.png">
+<link rel="manifest" href="req/img/fav/site.webmanifest">
+
+<link rel="preload" href="req/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="req/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="req/css/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pra1233.github.io/#website",
+      "url": "https://pra1233.github.io/",
+      "name": "Prabhat Singh",
+      "alternateName": ["Prabhat Singh Portfolio"],
+      "publisher": { "@id": "https://pra1233.github.io/#person" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://pra1233.github.io/#profilepage",
+      "url": "https://pra1233.github.io/",
+      "name": "Prabhat Singh | Full Stack Engineer · MERN & GenAI",
+      "isPartOf": { "@id": "https://pra1233.github.io/#website" },
+      "mainEntity": { "@id": "https://pra1233.github.io/#person" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://pra1233.github.io/#person",
+      "name": "Prabhat Singh",
+      "givenName": "Prabhat",
+      "familyName": "Singh",
+      "jobTitle": "Software Engineer · MERN Stack & GenAI",
+      "url": "https://pra1233.github.io",
+      "email": "mailto:prabhatsingh5725@gmail.com",
+      "image": "https://pra1233.github.io/req/img/profile.jpg",
+      "address": { "@type": "PostalAddress", "addressLocality": "Mulund, Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+      "alumniOf": "Ramniranjan Jhunjhunwala College",
+      "worksFor": { "@type": "Organization", "name": "CereLabs" },
+      "knowsAbout": [
+        "Full Stack Development", "MERN Stack", "React.js", "Next.js", "Node.js",
+        "GraphQL", "FastAPI", "Retrieval-Augmented Generation", "Large Language Models",
+        "OpenAI API", "Azure OpenAI", "Qdrant", "AWS", "Microsoft Azure", "Docker"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/iamprabhat-singh/",
+        "https://github.com/Pra1233"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="is-loading">
+
+<!-- ═══ Preloader · request / response pipeline ═══ -->
+<div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="Loading">
+  <div class="preloader__glow"></div>
+  <div class="preloader__scan"></div>
+  <div class="boot">
+    <div class="boot__cmd"><span class="prompt">prabhat@local</span> <span>:~$ npm run deploy -- --env=production</span> <span class="caret"></span></div>
+
+    <div class="pipeline" aria-hidden="true">
+      <div class="pipeline__track"><span class="pipeline__fill"></span></div>
+
+      <div class="stage" data-stage="build">
+        <div class="stage__dot">
+          <svg class="default" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3-6 9 6 9M16 3l6 9-6 9M14 3l-4 18"/></svg>
+          <span class="spin"></span>
+          <svg class="stage__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <span class="stage__label">Build</span>
+      </div>
+
+      <div class="stage" data-stage="test">
+        <div class="stage__dot">
+          <svg class="default" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          <span class="spin"></span>
+          <svg class="stage__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <span class="stage__label">Index</span>
+      </div>
+
+      <div class="stage" data-stage="deploy">
+        <div class="stage__dot">
+          <svg class="default" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="spin"></span>
+          <svg class="stage__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <span class="stage__label">Retrieve</span>
+      </div>
+
+      <div class="stage" data-stage="release">
+        <div class="stage__dot">
+          <svg class="default" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span class="spin"></span>
+          <svg class="stage__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <span class="stage__label">Respond</span>
+      </div>
+    </div>
+
+    <div class="boot__foot">
+      <div class="boot__status"><span class="text-muted">›</span> compiling the build graph<span class="text-muted">…</span></div>
+      <div class="boot__pct"><span class="n tnum">0</span><span class="s">%</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Ambient backdrop -->
+<div class="backdrop" aria-hidden="true">
+  <div class="backdrop__grid"></div>
+  <div class="backdrop__glow"></div>
+  <div class="backdrop__grain"></div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ═══ Navigation ═══ -->
+<header class="site-header" id="siteHeader">
+  <nav class="nav" id="nav" aria-label="Primary">
+    <a class="brand" href="#hero" aria-label="Prabhat Singh — home">
+      <span class="brand__mark">PS</span>
+      <span class="brand__name">Prabhat&nbsp;Singh <span class="role">— Full Stack &amp; GenAI</span></span>
+    </a>
+    <div class="nav__links" id="navLinks">
+      <a class="nav__link is-active" href="#hero">Home</a>
+      <a class="nav__link" href="#about">About</a>
+      <a class="nav__link" href="#work">Work</a>
+      <a class="nav__link" href="#projects">Projects</a>
+      <a class="nav__link" href="#stack">Stack</a>
+      <a class="nav__link" href="#education">Education</a>
+      <a class="nav__link" href="#contact">Contact</a>
+    </div>
+    <div class="nav__right">
+      <span class="nav__status" title="Local time · Mumbai (IST)">
+        <span class="live"></span>available
+        <span class="clock tnum" data-clock>00:00:00</span>
+      </span>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" data-cursor="theme">
+        <svg class="tt-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="tt-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn--primary nav__cta magnetic" href="#contact" data-cursor="connect">Let's talk</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ═══ Hero ═══ -->
+<section class="hero" id="hero">
+  <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+  <div class="container">
+    <div class="hero__grid">
+      <div class="hero__intro">
+        <span class="eyebrow hero__eyebrow">Full Stack Engineer <span class="reg">&nbsp;· MERN &amp; GenAI · Mulund, Mumbai</span></span>
+
+        <h1 class="hero__title" aria-label="Prabhat Singh">
+          <span class="line line--fill"><span data-decode="PRABHAT">PRABHAT</span></span>
+          <span class="line line--grad"><span data-decode="SINGH">SINGH</span><span class="blink" aria-hidden="true"></span></span>
+        </h1>
+
+        <p class="lead hero__lead">
+          I build reliable, production-grade software —
+          <span class="em">from React interfaces to RAG pipelines that actually ship.</span>
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg magnetic" href="#contact" data-cursor="connect">
+            Let's connect
+            <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#projects" data-cursor="open">
+            <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+            View the projects
+          </a>
+        </div>
+
+        <div class="status-strip" aria-label="Status">
+          <div class="stat">
+            <span class="stat__k">status</span>
+            <span class="stat__v live"><span class="dot"></span>open to opportunities</span>
+          </div>
+          <div class="stat">
+            <span class="stat__k">role</span>
+            <span class="stat__v">full stack · genai</span>
+          </div>
+          <div class="stat">
+            <span class="stat__k">since</span>
+            <span class="stat__v">2023 · 2.5y+</span>
+          </div>
+          <div class="stat">
+            <span class="stat__k">local</span>
+            <span class="stat__v tnum" data-clock>00:00:00</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Request trace — a RAG query drawn live · hover a node for its step -->
+      <div class="hero__graph" aria-hidden="true">
+        <svg class="git" viewBox="0 0 420 560" fill="none">
+          <!-- lines -->
+          <path class="g-line g-main"   d="M150 20 V 540" pathLength="1"/>
+          <path class="g-line g-branch" d="M150 120 C 150 168, 300 156, 300 204 V 356 C 300 404, 150 392, 150 440" pathLength="1"/>
+          <!-- response signal — a pulse rides the branch every few seconds -->
+          <path class="g-flow" d="M150 120 C 150 168, 300 156, 300 204 V 356 C 300 404, 150 392, 150 440" pathLength="1"/>
+
+          <!-- trace steps — each group is a fat hover target; the cursor shows the step -->
+          <g class="g-commit" data-cursor="client">
+            <circle class="g-hit" cx="150" cy="60" r="22"/>
+            <circle class="g-c g-c--main d1" cx="150" cy="60"  r="7" />
+            <text class="g-t g-t--dim d1" x="130" y="64"  text-anchor="end">client</text>
+          </g>
+          <g class="g-commit" data-cursor="POST /chat">
+            <circle class="g-hit" cx="150" cy="120" r="22"/>
+            <circle class="g-c g-c--acc  d2" cx="150" cy="120" r="7" />
+            <text class="g-t d2" x="130" y="124" text-anchor="end">POST /chat</text>
+          </g>
+          <g class="g-commit" data-cursor="embed query">
+            <circle class="g-hit" cx="300" cy="240" r="22"/>
+            <circle class="g-c g-c--acc  d3" cx="300" cy="240" r="7" />
+            <text class="g-t d3" x="320" y="244">embed query</text>
+          </g>
+          <g class="g-commit" data-cursor="qdrant.search()">
+            <circle class="g-hit" cx="300" cy="320" r="22"/>
+            <circle class="g-c g-c--acc  d4" cx="300" cy="320" r="7" />
+            <text class="g-t g-t--acc d4" x="320" y="324">qdrant.search() ✓</text>
+          </g>
+          <g class="g-commit" data-cursor="merge context">
+            <circle class="g-hit" cx="150" cy="440" r="22"/>
+            <circle class="g-c g-c--acc  d5" cx="150" cy="440" r="7" />
+            <text class="g-t d5" x="130" y="444" text-anchor="end">context ready</text>
+          </g>
+
+          <!-- final node + response tag -->
+          <g class="g-commit g-head" data-cursor="200 OK">
+            <circle class="g-hit" cx="150" cy="505" r="26"/>
+            <circle class="g-c g-c--acc  d5" cx="150" cy="505" r="8" />
+            <circle class="g-ring" cx="150" cy="505" r="9" />
+            <g class="g-tag">
+              <g class="g-tag__in">
+                <rect x="164" y="491" width="162" height="28" rx="14"/>
+                <text x="245" y="509" text-anchor="middle">response · 200 OK</text>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#about" aria-label="Scroll down" data-cursor="scroll">
+    <span class="txt">scroll</span>
+    <span class="rail"></span>
+  </a>
+</section>
+
+
+<!-- ═══ Marquee bridge ═══ -->
+<div class="marquee" aria-label="Full stack & GenAI toolchain">
+  <div class="marquee__track" id="marqueeTrack">
+    <span class="marquee__item"><span class="d"></span>JavaScript</span>
+    <span class="marquee__item"><span class="d"></span>TypeScript</span>
+    <span class="marquee__item"><span class="d"></span>Python</span>
+    <span class="marquee__item"><span class="d"></span>React.js</span>
+    <span class="marquee__item"><span class="d"></span>Next.js</span>
+    <span class="marquee__item"><span class="d"></span>Redux</span>
+    <span class="marquee__item"><span class="d"></span>Ant Design</span>
+    <span class="marquee__item"><span class="d"></span>Node.js</span>
+    <span class="marquee__item"><span class="d"></span>Express.js</span>
+    <span class="marquee__item"><span class="d"></span>FastAPI</span>
+    <span class="marquee__item"><span class="d"></span>GraphQL</span>
+    <span class="marquee__item"><span class="d"></span>REST APIs</span>
+    <span class="marquee__item"><span class="d"></span>WebSockets</span>
+    <span class="marquee__item"><span class="d"></span>Large Language Models</span>
+    <span class="marquee__item"><span class="d"></span>Retrieval-Augmented Generation</span>
+    <span class="marquee__item"><span class="d"></span>Prompt Engineering</span>
+    <span class="marquee__item"><span class="d"></span>OpenAI API</span>
+    <span class="marquee__item"><span class="d"></span>Azure OpenAI</span>
+    <span class="marquee__item"><span class="d"></span>Qdrant</span>
+    <span class="marquee__item"><span class="d"></span>MongoDB</span>
+    <span class="marquee__item"><span class="d"></span>PostgreSQL</span>
+    <span class="marquee__item"><span class="d"></span>MySQL</span>
+    <span class="marquee__item"><span class="d"></span>AWS</span>
+    <span class="marquee__item"><span class="d"></span>Microsoft Azure</span>
+    <span class="marquee__item"><span class="d"></span>Docker</span>
+    <span class="marquee__item"><span class="d"></span>Git</span>
+    <span class="marquee__item"><span class="d"></span>GitHub</span>
+    <span class="marquee__item"><span class="d"></span>Android Studio</span>
+    <span class="marquee__item"><span class="d"></span>C++</span>
+  </div>
+</div>
+
+
+<!-- ═══ 01 · whoami ═══ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about__grid">
+
+      <!-- identity card -->
+      <aside class="idcard" data-reveal="left">
+        <div class="idcard__head">
+          <span>identity.card</span>
+          <span class="on">verified</span>
+        </div>
+        <div class="idcard__photo">
+          <img src="req/img/profile.jpg" alt="Prabhat Singh" width="768" height="1344" loading="lazy">
+          <span class="idcard__scan"></span>
+        </div>
+        <div class="idcard__meta">
+          <div class="idcard__row"><span class="k">uid</span><span class="v">pra1233</span></div>
+          <div class="idcard__row"><span class="k">role</span><span class="v">full stack · genai engineer</span></div>
+          <div class="idcard__row"><span class="k">base</span><span class="v">Mulund, Mumbai · IN</span></div>
+          <div class="idcard__row"><span class="k">tz</span><span class="v">IST · UTC+05:30</span></div>
+          <div class="idcard__row"><span class="k">exp</span><span class="v">2.5y+ · since 2023</span></div>
+          <div class="idcard__row"><span class="k">status</span><span class="v acc">● open to opportunities</span></div>
+        </div>
+      </aside>
+
+      <!-- manifesto -->
+      <div class="about__body">
+        <div class="section-head">
+          <span class="eyebrow" data-reveal><span class="idx">01</span> — whoami</span>
+          <h2 data-reveal>Ship fast.<br>Keep it reliable.</h2>
+        </div>
+        <p class="lead-big" data-reveal>
+          2.5+ years turning product requirements into production software:
+          <span class="dim">MERN platforms and GenAI pipelines that actually hold up.</span>
+        </p>
+        <p data-reveal>
+          I work across the stack — <span class="hl">React and Next.js on the front end,
+          Node.js, Express and FastAPI on the backend</span> — with MongoDB, PostgreSQL and
+          Qdrant handling storage and retrieval. Recently that stack grew an AI layer: RAG
+          chatbots that actually know what they're talking about, LLM-driven document
+          generation, and structured data extraction from thousands of real documents
+          most pipelines would choke on.
+        </p>
+        <p data-reveal>
+          The throughline: <span class="hl">ship it end-to-end, make it production-grade,
+          and put it on real infrastructure</span> — AWS and Azure, Docker-based releases
+          across Development, UAT and Production, not just a demo that works on my machine.
+        </p>
+
+        <div class="ops-principles" data-stagger>
+          <article class="principle">
+            <span class="principle__n">01</span>
+            <h3>Full-stack by default</h3>
+            <p>I don't wait at the API boundary. If a feature needs a schema change, a new endpoint, and a UI to match, I build all three — and own the bugs across all of them too.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__n">02</span>
+            <h3>Production, not prototypes</h3>
+            <p>Deployed and supported real releases across Development, UAT, and Production.</p>
+          </article>
+          <article class="principle">
+            <span class="principle__n">03</span>
+            <h3>AI that's grounded</h3>
+            <p>RAG and LLM pipelines built on real retrieval, not just a clever prompt.</p>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ═══ 02 · Work — experience log ═══ -->
+<section class="section" id="work">
+  <div class="container">
+
+    <div class="section-head">
+      <span class="eyebrow" data-reveal>
+        <span class="idx">02</span> — experience.log
+      </span>
+      <h2 data-reveal>Where the code has shipped.</h2>
+    </div>
+
+    <div class="timeline" data-reveal>
+
+      <!-- CereLabs -->
+
+      <article class="release" data-reveal>
+        <div class="release__aside">
+          <span class="release__tag">role/current — HEAD</span>
+          <h3 class="release__co">CereLabs</h3>
+          <p class="release__period">Oct 2025 → present</p>
+        </div>
+
+        <div class="release__main">
+
+          <h4 class="release__role">
+            Software Engineer
+            <span class="now">now</span>
+          </h4>
+
+          <p class="release__sum">
+            Contributing to <span class="hl">ValuPro</span>, an AI-powered business
+            valuation platform, and building LLM-driven financial document extraction
+            pipelines and a full-stack RAG chatbot used across a 1,000+ document
+            knowledge base.
+          </p>
+
+          <div class="release__chips" data-stagger>
+            <span class="kchip"><span class="d"></span>GenAI</span>
+            <span class="kchip"><span class="d"></span>RAG</span>
+            <span class="kchip"><span class="d"></span>FastAPI</span>
+            <span class="kchip"><span class="d"></span>Azure OpenAI</span>
+            <span class="kchip"><span class="d"></span>Docker</span>
+            <span class="kchip"><span class="d"></span>Azure</span>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- Mindstack -->
+
+      <article class="release release--past" data-reveal>
+        <div class="release__aside">
+          <span class="release__tag">role/2024.02</span>
+          <h3 class="release__co">Mindstack Software Pvt. Ltd.</h3>
+          <p class="release__period">Feb 2024 → Oct 2025 · 1y 8m</p>
+        </div>
+
+        <div class="release__main">
+
+          <h4 class="release__role">
+            Full Stack Developer
+          </h4>
+
+          <p class="release__sum">
+            Built <span class="hl">MoveAI</span>, a digital post-surgery recovery
+            platform used across 100+ partner hospitals — a patient-facing mobile app,
+            a React admin portal, and real-time GraphQL subscription notifications for
+            surgeons and care teams.
+          </p>
+
+          <div class="release__chips" data-stagger>
+            <span class="kchip"><span class="d"></span>React.js</span>
+            <span class="kchip"><span class="d"></span>Next.js</span>
+            <span class="kchip"><span class="d"></span>GraphQL</span>
+            <span class="kchip"><span class="d"></span>Node.js</span>
+            <span class="kchip"><span class="d"></span>PostgreSQL</span>
+            <span class="kchip"><span class="d"></span>MongoDB</span>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Selected outcomes — numbered stat strip -->
+
+    <div class="impact-strip" data-reveal>
+
+      <span class="eyebrow">
+        <span class="idx">02a</span> — by the numbers
+      </span>
+
+      <h3 class="impact-title">Two years, four platforms.</h3>
+
+      <p class="impact-sub">Real documents processed, real hospitals onboarded, real releases shipped.</p>
+
+      <div class="impact-grid" data-stagger>
+
+        <article class="impact-stat">
+          <strong class="impact-stat__n">1000<span>+</span></strong>
+          <span class="impact-stat__l">Documents processed by LLM pipelines</span>
+        </article>
+
+        <article class="impact-stat">
+          <strong class="impact-stat__n">100<span>+</span></strong>
+          <span class="impact-stat__l">Partner hospitals on MoveAI</span>
+        </article>
+
+        <article class="impact-stat">
+          <strong class="impact-stat__n">2.5<span>+</span></strong>
+          <span class="impact-stat__l">Years in production engineering</span>
+        </article>
+
+        <article class="impact-stat">
+          <strong class="impact-stat__n">3</strong>
+          <span class="impact-stat__l">End-to-end platforms shipped</span>
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ 03 · Featured projects ═══ -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal><span class="idx">03</span> — ls -la projects/</span>
+      <h2 data-reveal>Selected work.</h2>
+    </div>
+
+    <div class="projects-grid" data-stagger>
+
+      <article class="proj-card is-feature">
+        <div>
+          <div class="proj-card__eyebrow">
+            <span>CereLabs · Oct 2025 → present</span>
+            <span class="proj-card__status"><span class="d"></span>in production</span>
+          </div>
+          <h3>ValuPro — AI-Powered Business Valuation Platform</h3>
+          <p>
+            An end-to-end valuation platform supporting financial document processing,
+            multiple valuation methodologies, assumption management, and approval
+            workflows — built for teams that need both speed and an audit trail.
+          </p>
+        </div>
+        <div>
+          <ul class="proj-card__points">
+            <li>Financial document processing across multiple valuation methodologies</li>
+            <li>Assumption management with full calculation traceability</li>
+            <li>Structured reporting and multi-step approval workflows</li>
+          </ul>
+          <div class="proj-card__stack">
+            <span class="kchip"><span class="d"></span>React.js</span>
+            <span class="kchip"><span class="d"></span>Next.js</span>
+            <span class="kchip"><span class="d"></span>Python</span>
+            <span class="kchip"><span class="d"></span>FastAPI</span>
+            <span class="kchip"><span class="d"></span>Azure OpenAI</span>
+            <span class="kchip"><span class="d"></span>Docker</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-card__eyebrow">
+          <span>CereLabs</span>
+          <span class="proj-card__status"><span class="d"></span>ongoing</span>
+        </div>
+        <h3>LLM Financial Data Extraction</h3>
+        <p>
+          OpenAI and Azure OpenAI extraction pipelines processing 1,000+ financial
+          documents — PDF, Word, and scanned files — using PyMuPDF with a
+          vision-based fallback for low-quality scans.
+        </p>
+        <div class="proj-card__stack">
+          <span class="kchip"><span class="d"></span>OpenAI</span>
+          <span class="kchip"><span class="d"></span>Azure OpenAI</span>
+          <span class="kchip"><span class="d"></span>PyMuPDF</span>
+          <span class="kchip"><span class="d"></span>Python</span>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-card__eyebrow">
+          <span>CereLabs</span>
+          <span class="proj-card__status"><span class="d"></span>in production</span>
+        </div>
+        <h3>Queryfic 2.0 — RAG Chatbot</h3>
+        <p>
+          A full-stack contextual chatbot enabling multi-document querying across a
+          1,000+ document knowledge base, with real-time chat delivered over
+          WebSockets.
+        </p>
+        <div class="proj-card__stack">
+          <span class="kchip"><span class="d"></span>React.js</span>
+          <span class="kchip"><span class="d"></span>Ant Design</span>
+          <span class="kchip"><span class="d"></span>FastAPI</span>
+          <span class="kchip"><span class="d"></span>Qdrant</span>
+          <span class="kchip"><span class="d"></span>WebSockets</span>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-card__eyebrow">
+          <span>Mindstack · Feb 2024 → Oct 2025</span>
+          <span class="proj-card__status is-past"><span class="d"></span>shipped</span>
+        </div>
+        <h3>MoveAI — Post-Surgery Recovery Platform</h3>
+        <p>
+          A patient-facing app and hospital admin portal serving 100+ partner
+          hospitals, with real-time GraphQL notifications and a case/ticket system
+          for patient-reported issues.
+        </p>
+        <div class="proj-card__stack">
+          <span class="kchip"><span class="d"></span>Next.js</span>
+          <span class="kchip"><span class="d"></span>React.js</span>
+          <span class="kchip"><span class="d"></span>GraphQL</span>
+          <span class="kchip"><span class="d"></span>PostgreSQL</span>
+          <span class="kchip"><span class="d"></span>MongoDB</span>
+          <span class="kchip"><span class="d"></span>AWS S3</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 04 · Stack — spec sheet ═══ -->
+<section class="section" id="stack">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal><span class="idx">04</span> — cat stack.config.js</span>
+      <h2 data-reveal>The toolchain, declared.</h2>
+    </div>
+
+    <div class="stack-stage" data-reveal>
+      <div class="stack-stage__copy">
+        <span class="stack-stage__label">production toolkit</span>
+        <p>Built across full-stack web platforms and GenAI pipelines — the same stack, start to finish.</p>
+      </div>
+
+      <div class="stack-stage__surface">
+        <figure class="spec spec--peek">
+          <figcaption>
+            <span class="d"></span>
+            <span class="path">config/</span>stack.config.js
+            <span class="path">· tracked · drift checked</span>
+            <span class="spec__hint">hover a card ↓</span>
+          </figcaption>
+          <span class="spec__scan" aria-hidden="true"></span>
+          <div class="spec__mask">
+            <pre data-stagger><span class="ln"><span class="no">1</span><span><span class="p">module.exports = {</span></span></span><span class="ln"><span class="no">2</span><span>  <span class="k">languages</span><span class="p">:</span>  <span class="p">[</span><span class="v">'javascript'</span><span class="p">,</span> <span class="v">'typescript'</span><span class="p">,</span> <span class="v">'python'</span><span class="p">,</span> <span class="v">'c++'</span><span class="p">]</span><span class="p">,</span></span></span><span class="ln"><span class="no">3</span><span>  <span class="k">frontend</span><span class="p">:</span>   <span class="p">[</span><span class="v">'react'</span><span class="p">,</span> <span class="v">'next.js'</span><span class="p">,</span> <span class="v">'redux'</span><span class="p">,</span> <span class="v">'ant-design'</span><span class="p">]</span><span class="p">,</span></span></span><span class="ln"><span class="no">4</span><span>  <span class="k">backend</span><span class="p">:</span>    <span class="p">[</span><span class="v">'node.js'</span><span class="p">,</span> <span class="v">'express'</span><span class="p">,</span> <span class="v">'fastapi'</span><span class="p">,</span> <span class="v">'graphql'</span><span class="p">]</span><span class="p">,</span></span></span><span class="ln"><span class="no">5</span><span>  <span class="k">ai_genai</span><span class="p">:</span>   <span class="p">[</span><span class="v">'openai'</span><span class="p">,</span> <span class="v">'azure-openai'</span><span class="p">,</span> <span class="v">'rag'</span><span class="p">,</span> <span class="v">'prompt-eng'</span><span class="p">]</span><span class="p">,</span></span></span><span class="ln"><span class="no">6</span><span>  <span class="k">databases</span><span class="p">:</span>  <span class="p">[</span><span class="v">'mongodb'</span><span class="p">,</span> <span class="v">'postgresql'</span><span class="p">,</span> <span class="v">'mysql'</span><span class="p">,</span> <span class="v">'qdrant'</span><span class="p">]</span><span class="p">,</span></span></span><span class="ln"><span class="no">7</span><span>  <span class="k">cloud</span><span class="p">:</span>      <span class="p">[</span><span class="v">'aws'</span><span class="p">,</span> <span class="v">'azure'</span><span class="p">,</span> <span class="v">'docker'</span><span class="p">]</span><span class="p">,</span></span></span><span class="ln"><span class="no">8</span><span>  <span class="k">tools</span><span class="p">:</span>      <span class="p">[</span><span class="v">'git'</span><span class="p">,</span> <span class="v">'github'</span><span class="p">]</span><span class="p">,</span></span></span><span class="ln"><span class="no">9</span><span></span></span><span class="ln"><span class="no">10</span><span>  <span class="k">mode</span><span class="p">:</span> <span class="v">'ship_end_to_end'</span><span class="p">,</span>  <span class="c">// full-stack, front to back, cloud to chat</span><span class="cursor-line"></span></span></span><span class="ln"><span class="no">11</span><span><span class="p">};</span></span></span></pre>
+          </div>
+        </figure>
+
+        <div class="stack-cards" data-stagger>
+          <article class="stack-card" data-keys="frontend,languages">
+            <span class="stack-card__k">build</span>
+            <strong>Frontend &amp; Core Languages</strong>
+            <p>React.js, Next.js, Redux, TypeScript, JavaScript</p>
+          </article>
+
+          <article class="stack-card" data-keys="backend,databases">
+            <span class="stack-card__k">serve</span>
+            <strong>Backend, APIs &amp; Data</strong>
+            <p>Node.js, Express, FastAPI, GraphQL, MongoDB, PostgreSQL, Qdrant</p>
+          </article>
+
+          <article class="stack-card" data-keys="ai_genai,cloud,tools">
+            <span class="stack-card__k">think</span>
+            <strong>GenAI &amp; Cloud Delivery</strong>
+            <p>OpenAI, Azure OpenAI, RAG, AWS, Azure, Docker</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 05 · Strengths & education ═══ -->
+<section class="section" id="education">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-reveal><span class="idx">05</span> — core.strengths()</span>
+      <h2 data-reveal>What I bring to a team.</h2>
+    </div>
+
+    <div class="credgroup">
+      <div class="awards3" data-stagger>
+        <article class="aw">
+          <div class="aw__year">01</div>
+          <h3 class="aw__t">End-to-End Ownership</h3>
+          <span class="aw__tag">full stack</span>
+          <p class="aw__d">From the database schema to the API to the interface someone actually uses — I'd rather own a feature end-to-end than hand it off halfway and hope nothing breaks in the gap.</p>
+        </article>
+        <article class="aw">
+          <div class="aw__year">02</div>
+          <h3 class="aw__t">Production-Grade GenAI</h3>
+          <span class="aw__tag">genai</span>
+          <p class="aw__d">RAG pipelines and LLM extraction jobs that run against a thousand real, messy documents — not a curated demo set — with Qdrant retrieval and a vision fallback for the scans that would otherwise fail silently.</p>
+        </article>
+        <article class="aw">
+          <div class="aw__year">03</div>
+          <h3 class="aw__t">Cloud Release Discipline</h3>
+          <span class="aw__tag">cloud &amp; devops</span>
+          <p class="aw__d">I've shipped the same release through Dev, UAT and Production more times than I can count — Docker images, AWS and Azure, and the discipline to support what I ship after it's live.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="credgroup" style="margin-bottom:0">
+      <div class="credgroup__label" data-reveal>education</div>
+      <div class="edu" data-reveal>
+        <span class="edu__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5M22 10v6"/></svg>
+        </span>
+        <div>
+          <div class="edu__deg">B.Sc. Computer Science</div>
+          <div class="edu__field">CGPA 9.1 / 10</div>
+          <div class="edu__school">Ramniranjan Jhunjhunwala College, Mumbai</div>
+        </div>
+        <span class="edu__years">2020 → 2023</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 06 · Contact ═══ -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <span class="eyebrow" data-reveal><span class="idx">06</span> — POST /contact</span>
+    <h2 class="contact__title" data-reveal>Let's build<br><span class="grad">something real.</span></h2>
+    <p class="contact__sub" data-reveal>Open to full-stack and GenAI engineering roles — or just a conversation about RAG pipelines, MERN platforms, or what to build next.</p>
+
+    <div class="contact__actions" data-reveal>
+      <a class="btn btn--primary btn--lg magnetic" href="mailto:prabhatsingh5725@gmail.com" data-cursor="send">
+        Email me
+        <svg class="btn__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="https://www.linkedin.com/in/iamprabhat-singh/" target="_blank" rel="noopener" data-cursor="open">
+        <svg class="btn__ico" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13M7.12 20.45H3.56V9h3.56z"/></svg>
+        LinkedIn
+      </a>
+      <a class="btn btn--ghost btn--lg" href="https://github.com/Pra1233" target="_blank" rel="noopener" data-cursor="open">
+        <svg class="btn__ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2"/></svg>
+        GitHub
+      </a>
+    </div>
+
+    <div data-reveal>
+      <button class="copyline" id="copyEmail" data-copy="prabhatsingh5725@gmail.com" data-cursor="copy" type="button" aria-live="polite">
+        <span class="p">$</span>
+        <span class="addr">echo prabhatsingh5725@gmail.com | clip</span>
+        <span class="ok">✓ copied to clipboard</span>
+      </button>
+    </div>
+
+    <div class="contact__meta" data-reveal style="margin-top:2.2rem">
+      <span>base: Mulund, Mumbai, IN</span>
+      <a href="https://www.google.com/maps?q=Mulund,Mumbai,India" target="_blank" rel="noopener" data-cursor="map">Mulund, Mumbai ↗</a>
+      <span>tz: IST · UTC+05:30</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══ Footer ═══ -->
+<footer class="site-footer">
+  <div class="container footer__row">
+    <a class="footer__brand" href="#hero" data-cursor="top">
+      <span class="brand__mark">PS</span> Prabhat Singh
+    </a>
+    <span class="footer__mono">© 2026 · built end-to-end · status: <span class="text-accent">operational</span></span>
+    <div class="footer__links">
+      <a href="https://www.linkedin.com/in/iamprabhat-singh/" target="_blank" rel="noopener" data-cursor="open">LinkedIn</a>
+      <a href="https://github.com/Pra1233" target="_blank" rel="noopener" data-cursor="open">GitHub</a>
+      <a href="mailto:prabhatsingh5725@gmail.com" data-cursor="send">Email</a>
+      <a href="#hero" data-cursor="top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+<script src="req/js/preloader.js" defer></script>
+<script src="req/js/main.js" defer></script>
+<script src="req/js/cursor.js" defer></script>
+</body>
+</html>
