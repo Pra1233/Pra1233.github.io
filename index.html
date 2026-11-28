@@ -217,7 +217,7 @@ content="Prabhat Singh, Prabhat Singh Software Engineer, Prabhat Singh Full Stac
 
         <p class="lead hero__lead">
           I build reliable, production-grade software —
-          <span class="em">from React interfaces to RAG pipelines that actually ship.</span>
+          <span class="em">from React interfaces to RAG pipelines, end to end.</span>
         </p>
 
         <div class="hero__actions">
@@ -386,21 +386,20 @@ content="Prabhat Singh, Prabhat Singh Software Engineer, Prabhat Singh Full Stac
           I work across the stack — <span class="hl">React and Next.js on the front end,
           Node.js, Express and FastAPI on the backend</span> — with MongoDB, PostgreSQL and
           Qdrant handling storage and retrieval. Recently that stack grew an AI layer: RAG
-          chatbots that actually know what they're talking about, LLM-driven document
-          generation, and structured data extraction from thousands of real documents
-          most pipelines would choke on.
+          chatbots grounded in real retrieval, LLM-driven document generation, and
+          structured data extraction from thousands of real-world documents.
         </p>
         <p data-reveal>
           The throughline: <span class="hl">ship it end-to-end, make it production-grade,
-          and put it on real infrastructure</span> — AWS and Azure, Docker-based releases
-          across Development, UAT and Production, not just a demo that works on my machine.
+          and put it on real infrastructure</span> — AWS and Azure, with Docker-based
+          releases across Development, UAT and Production.
         </p>
 
         <div class="ops-principles" data-stagger>
           <article class="principle">
             <span class="principle__n">01</span>
             <h3>Full-stack by default</h3>
-            <p>I don't wait at the API boundary. If a feature needs a schema change, a new endpoint, and a UI to match, I build all three — and own the bugs across all of them too.</p>
+            <p>If a feature needs a schema change, a new endpoint, and a UI to match, I build all three and take ownership of the result across the stack.</p>
           </article>
           <article class="principle">
             <span class="principle__n">02</span>
@@ -410,7 +409,7 @@ content="Prabhat Singh, Prabhat Singh Software Engineer, Prabhat Singh Full Stac
           <article class="principle">
             <span class="principle__n">03</span>
             <h3>AI that's grounded</h3>
-            <p>RAG and LLM pipelines built on real retrieval, not just a clever prompt.</p>
+            <p>RAG and LLM pipelines built on solid retrieval, not just prompting.</p>
           </article>
         </div>
       </div>
@@ -646,6 +645,55 @@ content="Prabhat Singh, Prabhat Singh Software Engineer, Prabhat Singh Full Stac
         </div>
       </article>
 
+      <article class="proj-card">
+        <div class="proj-card__eyebrow">
+          <span>Personal project</span>
+          <span class="proj-card__status is-past"><span class="d"></span>shipped</span>
+        </div>
+        <h3>Enterprise RAG App</h3>
+        <p>
+          A document Q&amp;A platform where users upload PDFs and get answers grounded
+          in their own documents, with cited sources. Hybrid search and reranking over
+          Qdrant, JWT auth with role-based access, per-user quotas, an admin audit log,
+          and an async ingestion pipeline.
+        </p>
+        <div class="proj-card__stack">
+          <span class="kchip"><span class="d"></span>React.js</span>
+          <span class="kchip"><span class="d"></span>FastAPI</span>
+          <span class="kchip"><span class="d"></span>Qdrant</span>
+          <span class="kchip"><span class="d"></span>PostgreSQL</span>
+          <span class="kchip"><span class="d"></span>Redis</span>
+          <span class="kchip"><span class="d"></span>Docker</span>
+        </div>
+        <div class="proj-card__links" style="margin-top:1rem;display:flex;gap:.9rem">
+          <a href="https://github.com/Pra1233/enterprise-rag-app" target="_blank" rel="noopener" data-cursor="open">View on GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-card__eyebrow">
+          <span>Personal project</span>
+          <span class="proj-card__status is-past"><span class="d"></span>shipped</span>
+        </div>
+        <h3>Customer Success Platform</h3>
+        <p>
+          A full-stack tool for tracking customers and meeting notes, where an LLM turns
+          raw notes into structured insights — summary, sentiment, action items, and
+          risks — surfaced on a dashboard that flags customers with negative sentiment.
+        </p>
+        <div class="proj-card__stack">
+          <span class="kchip"><span class="d"></span>Next.js</span>
+          <span class="kchip"><span class="d"></span>FastAPI</span>
+          <span class="kchip"><span class="d"></span>PostgreSQL</span>
+          <span class="kchip"><span class="d"></span>Redis</span>
+          <span class="kchip"><span class="d"></span>OpenAI API</span>
+          <span class="kchip"><span class="d"></span>Docker</span>
+        </div>
+        <div class="proj-card__links" style="margin-top:1rem;display:flex;gap:.9rem">
+          <a href="https://github.com/Pra1233/customer-success-platform" target="_blank" rel="noopener" data-cursor="open">View on GitHub ↗</a>
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -716,13 +764,13 @@ content="Prabhat Singh, Prabhat Singh Software Engineer, Prabhat Singh Full Stac
           <div class="aw__year">01</div>
           <h3 class="aw__t">End-to-End Ownership</h3>
           <span class="aw__tag">full stack</span>
-          <p class="aw__d">From the database schema to the API to the interface someone actually uses — I'd rather own a feature end-to-end than hand it off halfway and hope nothing breaks in the gap.</p>
+          <p class="aw__d">From the database schema to the API to the interface people actually use — I prefer to own a feature end-to-end rather than hand it off midway.</p>
         </article>
         <article class="aw">
           <div class="aw__year">02</div>
           <h3 class="aw__t">Production-Grade GenAI</h3>
           <span class="aw__tag">genai</span>
-          <p class="aw__d">RAG pipelines and LLM extraction jobs that run against a thousand real, messy documents — not a curated demo set — with Qdrant retrieval and a vision fallback for the scans that would otherwise fail silently.</p>
+          <p class="aw__d">RAG pipelines and LLM extraction jobs that run reliably against a thousand real, messy documents, with Qdrant retrieval and a vision-based fallback for low-quality scans.</p>
         </article>
         <article class="aw">
           <div class="aw__year">03</div>
